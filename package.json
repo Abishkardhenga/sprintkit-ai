@@ -1,0 +1,30 @@
+{
+  "name": "sprintkit-ai",
+  "version": "1.0.0",
+  "description": "Claude Code skill: AI Sprint Kit - Convert raw app ideas into fully detailed execution blueprints with sprint-based development plans for AI-first solo development",
+  "keywords": [
+    "claude-code",
+    "claude-code-skill",
+    "claude-code-plugin",
+    "ai-sprint-kit",
+    "sprint-planning",
+    "system-design",
+    "ai-development",
+    "project-planning",
+    "technical-architecture",
+    "software-engineering",
+    "product-architect"
+  ],
+  "author": "abishkardhengaaa",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "files": [
+    "skills",
+    "plugin.json",
+    "README.md"
+  ],
+  "claude-code-plugin": true
+}
